@@ -1,0 +1,3 @@
+bibata-cursor-theme
+catppuccin-gtk-theme-mocha
+cava

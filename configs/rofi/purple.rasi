@@ -1,0 +1,51 @@
+* {
+    bg: #11111bdd;
+    bg-alt: #1e1e2ecc;
+    fg: #cdd6f4;
+    purple: #cba6f7;
+    selected: #313244;
+
+    border-radius: 18px;
+}
+
+window {
+    width: 900px;
+    transparency: "real";
+    background-color: @bg;
+    border: 2px;
+    border-color: @purple;
+}
+
+mainbox {
+    children: [inputbar, message, listview];
+    spacing: 12px;
+    padding: 18px;
+}
+
+inputbar {
+    background-color: @bg-alt;
+    border-radius: 14px;
+    padding: 12px;
+}
+
+entry {
+    placeholder: "Search...";
+    placeholder-color: #6c7086;
+}
+
+listview {
+    lines: 10;
+    columns: 2;
+    spacing: 10px;
+}
+
+element {
+    padding: 12px;
+    border-radius: 14px;
+}
+
+element selected {
+    background-color: @selected;
+    border: 1px;
+    border-color: @purple;
+}
