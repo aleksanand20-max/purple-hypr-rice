@@ -1,6 +1,6 @@
 # Purple Hypr Rice
 
-Professional Hyprland rice for Arch Linux.
+Professional (in future) Hyprland rice for Arch Linux.
 
 ## Features
 
