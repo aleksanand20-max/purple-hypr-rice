@@ -139,7 +139,7 @@ deploy_configs() {
 
     mkdir -p "$CONFIG_DIR"
 
-    cp -r configs/* "$CONFIG_DIR/"
+    rsync -a --delete configs/ ~/.config/
 
     success "Dotfiles deployed."
 }
